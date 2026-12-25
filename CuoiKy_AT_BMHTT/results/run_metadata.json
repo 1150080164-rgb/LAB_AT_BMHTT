@@ -1,0 +1,102 @@
+{
+  "started_at": "2026-12-14T06:40:48.072841+00:00",
+  "completed_at": "2026-12-14T06:41:46.357831+00:00",
+  "python_version": "3.11.9",
+  "seeds": [
+    42,
+    100,
+    2026,
+    7,
+    1234
+  ],
+  "labeled_benchmark_datasets": [
+    "MITRE_CWE_CAPEC",
+    "NIST_NVD_CVE",
+    "OWASP_BENCHMARK_PYTHON"
+  ],
+  "sast_policy": "Inference only; excluded from mapping accuracy without gold labels.",
+  "ingest_summary": {
+    "before": {
+      "MITRE_CWE_CAPEC": 336,
+      "NIST_NVD_CVE": 500,
+      "OWASP_BENCHMARK_PYTHON": 369,
+      "REAL_SAST_SCANS": 716
+    },
+    "after": {
+      "MITRE_CWE_CAPEC": 336,
+      "NIST_NVD_CVE": 500,
+      "OWASP_BENCHMARK_PYTHON": 369,
+      "REAL_SAST_SCANS": 716
+    },
+    "split_counts": {
+      "MITRE_CWE_CAPEC": {
+        "train": 168,
+        "val": 67,
+        "test": 101
+      },
+      "NIST_NVD_CVE": {
+        "train": 250,
+        "val": 100,
+        "test": 150
+      },
+      "OWASP_BENCHMARK_PYTHON": {
+        "train": 187,
+        "val": 76,
+        "test": 106
+      },
+      "REAL_SAST_SCANS": {
+        "inference": 716
+      }
+    },
+    "group_leakage": {
+      "MITRE_CWE_CAPEC": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "NIST_NVD_CVE": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "OWASP_BENCHMARK_PYTHON": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "REAL_SAST_SCANS": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      }
+    },
+    "cross_tool_duplicate_groups": 131,
+    "cross_tool_duplicate_findings": 131
+  },
+  "capec_pattern_count": 559,
+  "test_findings_per_dataset_per_seed": {
+    "MITRE_CWE_CAPEC": 101,
+    "NIST_NVD_CVE": 150,
+    "OWASP_BENCHMARK_PYTHON": 106
+  },
+  "benchmark_seed_method_rows": 75,
+  "finding_prediction_rows": 8985,
+  "sast_m5_predictions_persisted": 1085,
+  "sast_inference_statistics": {
+    "total_findings": 1085,
+    "remediation_nonempty_count": 1082,
+    "remediation_nonempty_rate_percent": 99.7235,
+    "priority_human_review_count": 679,
+    "auto_suggest_count": 406
+  },
+  "generated_figures": [
+    "fig1_datasets_and_cleaning.png",
+    "fig2_roc_pr_curves.png",
+    "fig3_confusion_matrix_and_sota.png",
+    "fig4_stability_and_ablation.png",
+    "fig5_xai_shap_and_occlusion.png",
+    "fig6_threshold_and_calibration.png"
+  ],
+  "threshold_sweep_rows": 5916,
+  "missing_cwe_stress_rows": 450
+}

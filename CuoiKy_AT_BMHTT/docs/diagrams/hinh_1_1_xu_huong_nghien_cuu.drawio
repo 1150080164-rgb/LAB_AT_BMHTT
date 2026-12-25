@@ -1,0 +1,72 @@
+<mxfile host="app.diagrams.net" modified="2026-12-25T11:45:00.000Z" agent="draw.io" version="24.7.17">
+  <diagram id="hinh-1-1" name="Hinh 1.1 - Xu huong 4 truc nghien cuu CTI">
+    <mxGraphModel dx="1200" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Title -->
+        <mxCell id="t1" value="XU HƯỚNG PHÁT TRIỂN 4 TRỤC NGHIÊN CỨU CHIA SẺ CTI VÀ QUẢN TRỊ LỖ HỔNG (1995–2025)" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=15;fontStyle=1;fontColor=#1A237E;" vertex="1" parent="1">
+          <mxGeometry x="60" y="15" width="980" height="30" as="geometry" />
+        </mxCell>
+        <!-- Timeline Arrow -->
+        <mxCell id="tl_line" value="" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#37474F;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50" y="75" as="sourcePoint" />
+            <mxPoint x="1050" y="75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Phase headers -->
+        <mxCell id="p1_hdr" value="GIAI ĐOẠN 1 (1995–2010)&#xa;Niềm tin &amp; Kinh tế học chia sẻ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8EAF6;strokeColor=#3949AB;fontFamily=Times New Roman;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="95" width="300" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_hdr" value="GIAI ĐOẠN 2 (2015–2022)&#xa;Công bố lỗ hổng, Zero Trust &amp; CTI dữ liệu" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontFamily=Times New Roman;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="95" width="330" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_hdr" value="GIAI ĐOẠN 3 (2025–NAY)&#xa;Khung hệ sinh thái &amp; Khoảng trống DT080" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontFamily=Times New Roman;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="740" y="95" width="310" height="45" as="geometry" />
+        </mxCell>
+        <!-- Phase 1 boxes (Axes 1 & 2) -->
+        <mxCell id="p1_b1" value="&lt;b&gt;Trục 1: Niềm tin con người &amp; công nghệ&lt;/b&gt;&lt;br/&gt;• Mayer et al. (1995) [12]: Mô hình niềm tin tổ chức&lt;br/&gt;• McKnight et al. (1998, 2002) [13][14]: Niềm tin ban đầu&lt;br/&gt;• Pavlou (2002) [16]: Niềm tin định chế B2B&lt;br/&gt;• Wasko &amp; Faraj (2005) [18]; Piccoli (2005) [17]&lt;br/&gt;• Bélanger &amp; Carter (2008) [2]: Niềm tin &amp; rủi ro" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=6;fillColor=#FFFFFF;strokeColor=#5C6BC0;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="50" y="155" width="300" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_b2" value="&lt;b&gt;Trục 2: Kinh tế học chia sẻ bảo mật&lt;/b&gt;&lt;br/&gt;• Gal-Or &amp; Ghose (2005) [6]: Động lực tham gia ISAC&lt;br/&gt;• Gordon et al. (2010) [7]: Giá trị công bố tự nguyện&lt;br/&gt;&lt;i&gt;Hạn chế:&lt;/i&gt; Thiên về mô hình lý thuyết kinh tế và hành vi tổ chức, chưa gắn với cảnh báo mã nguồn." style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=6;fillColor=#FAFAFA;strokeColor=#5C6BC0;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="50" y="315" width="300" height="115" as="geometry" />
+        </mxCell>
+        <!-- Phase 2 boxes (Axes 2, 3, 4) -->
+        <mxCell id="p2_b1" value="&lt;b&gt;Trục 2 &amp; 3: Công bố lỗ hổng &amp; Zero Trust&lt;/b&gt;&lt;br/&gt;• Mitra &amp; Ransbotham (2015) [15]: Cơ chế công bố lỗ hổng&lt;br/&gt;• Bélanger &amp; Xu (2015) [3]: Quyền riêng tư thông tin&lt;br/&gt;• Kauffman &amp; Weber (2020) [11]; Zhuang et al. (2020) [19]&lt;br/&gt;• Collier &amp; Sarkis (2021) [4]: Chuỗi cung ứng Zero Trust&lt;br/&gt;• John et al. (2022) [10]: Tổng hợp CTI mã nguồn mở" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=6;fillColor=#FFFFFF;strokeColor=#1976D2;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="155" width="330" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_b2" value="&lt;b&gt;Trục 4: Chia sẻ &amp; phát hiện CTI hướng dữ liệu&lt;/b&gt;&lt;br/&gt;• Jasper (2016) [9]: Khung chia sẻ CTI theo ngành&lt;br/&gt;• Zrahia (2018) [20]: Mạng lưới chia sẻ giữa hãng bảo mật&lt;br/&gt;• Ebrahimi et al. (2020) [5]: Học bán giám sát chợ ngầm&lt;br/&gt;• Hoffmann (2021) [8]: Lưu chuyển tri thức tình báo" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=6;fillColor=#FAFAFA;strokeColor=#1976D2;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="315" width="330" height="115" as="geometry" />
+        </mxCell>
+        <!-- Phase 3 boxes -->
+        <mxCell id="p3_b1" value="&lt;b&gt;Bài báo gốc: Abraham et al. (2025) [1]&lt;/b&gt;&lt;br/&gt;• Journal of Cybersecurity (DOI: 10.1093/cybsec/tyaf016)&lt;br/&gt;• Tổng hợp phỏng vấn 40 chuyên gia thành &lt;b&gt;Khung 10 yếu tố&lt;/b&gt; (4 Influences, 3 Willingness, 3 Maturity)&lt;br/&gt;&lt;i&gt;Khoảng trống:&lt;/i&gt; Thuần lý thuyết, chưa có mã nguồn thực thi hay đánh giá định lượng SAST → CAPEC." style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=6;fillColor=#FFFFFF;strokeColor=#388E3C;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="740" y="155" width="310" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_b2" value="&lt;b&gt;Định vị đóng góp của Đề tài DT080&lt;/b&gt;&lt;br/&gt;• Chuẩn hóa SAST đa công cụ (Bandit, Ruff) vào SQLite&lt;br/&gt;• Ánh xạ lai M5 (CWE + TF-IDF) sang 559 MITRE CAPEC&lt;br/&gt;• Đánh giá 3 tập thật (Leakage = 0), Stress Test thiếu CWE&lt;br/&gt;• Khóa ngưỡng τ*, XAI Token Occlusion &amp; Audit Log" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=6;fillColor=#FFF8E1;strokeColor=#F57F17;strokeWidth=2;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="740" y="315" width="310" height="115" as="geometry" />
+        </mxCell>
+        <!-- Connectors -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;strokeColor=#455A64;strokeWidth=1.5;" edge="1" source="p1_b1" target="p2_b1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;strokeColor=#455A64;strokeWidth=1.5;" edge="1" source="p1_b2" target="p2_b2" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;strokeColor=#455A64;strokeWidth=1.5;" edge="1" source="p2_b1" target="p3_b1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;strokeColor=#455A64;strokeWidth=1.5;" edge="1" source="p2_b2" target="p3_b1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;strokeColor=#F57F17;strokeWidth=2;" edge="1" source="p3_b1" target="p3_b2" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Footer note -->
+        <mxCell id="fn1" value="Tổng hợp từ 20 công trình có mã DOI chính thức trích từ danh mục tham khảo của Abraham et al. (2025) [1]–[20]" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=11;fontStyle=2;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="60" y="455" width="980" height="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

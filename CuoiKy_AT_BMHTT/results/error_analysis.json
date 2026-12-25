@@ -1,0 +1,13 @@
+{
+  "label_scope": "Labeled CWE_CAPEC and NVD_CVE test findings only",
+  "method": "M5_Hybrid_CWE_TFIDF",
+  "counting_unit": "Prediction occurrence across seed-specific test splits",
+  "total_errors": 0,
+  "unique_error_findings": 0,
+  "group_counts": {
+    "1_CWE_Multi_CAPEC_Ambiguity": 0,
+    "2_Missing_CWE_Lexical_Mismatch": 0,
+    "3_Other_Mismatch": 0
+  },
+  "cases": []
+}

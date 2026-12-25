@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net" modified="2026-12-25T11:45:00.000Z" agent="draw.io" version="24.7.17">
+  <diagram id="hinh-1-2" name="Hinh 1.2 - Khung 10 yeu to Abraham 2025 va DT080">
+    <mxGraphModel dx="1200" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Title -->
+        <mxCell id="t1" value="KHUNG 10 YẾU TỐ CHIA SẺ CTI (ABRAHAM ET AL., 2025) VÀ PHẠM VI HIỆN THỰC HÓA CỦA DT080" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=14;fontStyle=1;fontColor=#1A237E;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="1020" height="30" as="geometry" />
+        </mxCell>
+        <!-- Left Group: Influences -->
+        <mxCell id="g_inf" value="INFLUENCES (4 yếu tố ảnh hưởng)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=6;fillColor=#E8EAF6;strokeColor=#3949AB;fontFamily=Times New Roman;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="260" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" value="1. Trust in People&#xa;(Niềm tin con người)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3949AB;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="100" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" value="2. Trust in Technology&#xa;(Niềm tin công nghệ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3949AB;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="165" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="i3" value="3. Zero Trust&#xa;(Không tin mặc định)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3949AB;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="230" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="i4" value="4. Compliance &amp; Challenges&#xa;(Tuân thủ &amp; rào cản pháp lý)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3949AB;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="295" width="220" height="50" as="geometry" />
+        </mxCell>
+        <!-- Middle Group: Enablers -->
+        <mxCell id="g_en" value="ENABLERS (6 yếu tố thúc đẩy &amp; năng lực)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=6;fillColor=#E3F2FD;strokeColor=#1565C0;fontFamily=Times New Roman;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="60" width="380" height="300" as="geometry" />
+        </mxCell>
+        <!-- Willingness sub-box -->
+        <mxCell id="g_will" value="Willingness (Mức độ sẵn sàng)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;verticalAlign=top;spacingTop=4;fillColor=#FFFFFF;strokeColor=#1976D2;fontFamily=Times New Roman;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="95" width="340" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="w1" value="5. Actionability&#xa;(Tính hành động)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0288D1;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="392" y="130" width="100" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="w2" value="6. Reciprocity&#xa;(Có đi có lại)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0288D1;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="130" width="100" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="w3" value="7. Retribution&#xa;(Rủi ro trả đũa)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0288D1;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="608" y="130" width="100" height="65" as="geometry" />
+        </mxCell>
+        <!-- Maturity sub-box -->
+        <mxCell id="g_mat" value="Maturity (Năng lực trưởng thành)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;verticalAlign=top;spacingTop=4;fillColor=#FFFFFF;strokeColor=#1976D2;fontFamily=Times New Roman;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="225" width="340" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" value="8. Tradecraft&#xa;(Kỹ năng phân tích)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="392" y="260" width="100" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" value="9. Platform&#xa;(Nền tảng kỹ thuật)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="260" width="100" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" value="10. Governance&#xa;(Quản trị &amp; kiểm toán)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="608" y="260" width="100" height="65" as="geometry" />
+        </mxCell>
+        <!-- Right Group: Practice -->
+        <mxCell id="g_pr" value="PRACTICE (Thực hành chia sẻ CTI)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=6;fillColor=#F3E5F5;strokeColor=#7B1FA2;fontFamily=Times New Roman;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="60" width="260" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="pr1" value="What gets shared&#xa;(Nội dung CTI chuẩn hóa)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="820" y="105" width="220" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="pr2" value="Who shares&#xa;(Vai trò chuyên gia / tổ chức)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="820" y="190" width="220" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="pr3" value="How &amp; when sharing happens&#xa;(Quy trình &amp; thời điểm định tuyến)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="820" y="275" width="220" height="65" as="geometry" />
+        </mxCell>
+        <!-- Arrows between top groups -->
+        <mxCell id="a_12" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;strokeWidth=2;strokeColor=#37474F;" edge="1" source="g_inf" target="g_en" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_23" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;strokeWidth=2;strokeColor=#37474F;" edge="1" source="g_en" target="g_pr" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Bottom Box: DT080 Selective Realization -->
+        <mxCell id="g_dt" value="PHẠM VI HIỆN THỰC HÓA CÓ CHỌN LỌC CỦA NGUYÊN MẪU DT080 (MỨC KỸ THUẬT CỤC BỘ)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=6;fillColor=#FFF8E1;strokeColor=#F57F17;strokeWidth=2;fontFamily=Times New Roman;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="1020" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="dt1" value="&lt;b&gt;1. Chuẩn hóa &amp; Toàn vẹn&lt;/b&gt;&lt;br/&gt;• Normalizer Bandit/Ruff&lt;br/&gt;• SHA-256 manifest.json&lt;br/&gt;• SQLite tham số hóa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F57F17;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="65" y="458" width="215" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="dt2" value="&lt;b&gt;2. Ánh xạ &amp; Remediation&lt;/b&gt;&lt;br/&gt;• Mô hình lai M5 (CWE+TF-IDF)&lt;br/&gt;• 559 mẫu MITRE CAPEC v3.9&lt;br/&gt;• 99,72% kèm hướng dẫn sửa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F57F17;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="315" y="458" width="215" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="dt3" value="&lt;b&gt;3. Khóa ngưỡng τ* &amp; XAI&lt;/b&gt;&lt;br/&gt;• Khóa τ* trên Validation&lt;br/&gt;• 679 Priority / 406 Auto-Suggest&lt;br/&gt;• Giải thích TF-IDF &amp; Occlusion" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F57F17;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="565" y="458" width="215" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="dt4" value="&lt;b&gt;4. Duyệt &amp; Audit Log&lt;/b&gt;&lt;br/&gt;• Streamlit Human-in-the-loop&lt;br/&gt;• Approve / Correct CAPEC&lt;br/&gt;• Ghi vết analyst_audit_log" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F57F17;fontFamily=Times New Roman;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="815" y="458" width="220" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="da1" style="endArrow=classic;html=1;strokeColor=#F57F17;strokeWidth=1.5;" edge="1" source="dt1" target="dt2" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="da2" style="endArrow=classic;html=1;strokeColor=#F57F17;strokeWidth=1.5;" edge="1" source="dt2" target="dt3" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="da3" style="endArrow=classic;html=1;strokeColor=#F57F17;strokeWidth=1.5;" edge="1" source="dt3" target="dt4" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <!-- Vertical mapping arrows -->
+        <mxCell id="m_down1" value="Ánh xạ kỹ thuật" style="endArrow=classic;html=1;dashed=1;strokeColor=#F57F17;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=10;" edge="1" source="g_inf" target="dt1" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m_down2" value="Hiện thực Actionability / Tradecraft / Platform" style="endArrow=classic;html=1;dashed=1;strokeColor=#F57F17;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=10;" edge="1" source="g_en" target="g_dt" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m_down3" value="Định tuyến &amp; kiểm toán" style="endArrow=classic;html=1;dashed=1;strokeColor=#F57F17;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=10;" edge="1" source="g_pr" target="dt4" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

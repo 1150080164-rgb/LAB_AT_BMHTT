@@ -1,0 +1,137 @@
+{
+  "source_url": "https://capec.mitre.org/data/xml/capec_latest.xml",
+  "version": "3.9",
+  "downloaded_at": "2026-10-16T14:01:00.887658+00:00",
+  "sha256": "70279a2dff0cb0ad79e546adb07828335a704ad5210e047e09e986172fc9e34d",
+  "terms_of_use": "https://www.mitre.org/legal/terms-use",
+  "datasets": {
+    "MITRE_CWE_5.0": {
+      "source_url": "https://cwe.mitre.org/data/xml/cwec_latest.xml.zip",
+      "local_path": "raw/cwec/cwec_v5.0.xml",
+      "downloaded_at": "2026-12-14T06:40:48.077839+00:00",
+      "sha256": "47165a9593def89c69b9ef50c34d99ac68db55df8373613e85e9cc9ceecefb1d",
+      "description": "MITRE CWE catalog XML"
+    },
+    "NIST_NVD_CVE": {
+      "source_url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+      "local_path": "raw/nvd_cves.json",
+      "downloaded_at": "2026-12-14T06:40:48.098830+00:00",
+      "sha256": "bb5a08b723a8061e70fd6d16b343cfa1b516c6059b74e25214864786d283e4f8",
+      "description": "NIST NVD CVE API 2.0 page"
+    },
+    "DAMN_RESTAURANT_ZIP": {
+      "source_url": "https://github.com/theowni/Damn-Vulnerable-RESTaurant-API-Game/archive/refs/heads/main.zip",
+      "local_path": "raw/damn_restaurant.zip",
+      "downloaded_at": "2026-12-14T06:40:48.100839+00:00",
+      "sha256": "3fc06a6939ed054fe2182ca2856695ea5a06aaca169e914b220e87d1ed309bea",
+      "description": "Public vulnerable Python repository"
+    },
+    "OWASP_BENCHMARK_PYTHON_ZIP": {
+      "source_url": "https://github.com/OWASP-Benchmark/BenchmarkPython/archive/refs/heads/main.zip",
+      "local_path": "raw/owasp_benchmarkpython.zip",
+      "downloaded_at": "2026-12-14T06:40:48.101838+00:00",
+      "sha256": "badffe70c285ece4a7ca72530a6744dc08581a440906289436a1b7d13fd28640",
+      "description": "Public OWASP vulnerable Python benchmark"
+    }
+  },
+  "MITRE_CAPEC": {
+    "source_url": "https://capec.mitre.org/data/xml/capec_latest.xml",
+    "terms_of_use": "https://www.mitre.org/legal/terms-use"
+  },
+  "manifest_generated_at": "2026-12-14T06:40:48.910846+00:00",
+  "input_files": {
+    "capec_latest.xml": {
+      "sha256": "70279a2dff0cb0ad79e546adb07828335a704ad5210e047e09e986172fc9e34d",
+      "source_url": "https://capec.mitre.org/data/xml/capec_latest.xml",
+      "dataset": "MITRE CAPEC 3.9",
+      "license_or_terms": "https://www.mitre.org/legal/terms-use",
+      "tool": null,
+      "created_at": "2026-12-14T06:40:48.910846+00:00"
+    },
+    "raw/bandit_benchmark.json": {
+      "sha256": "742c94d7d747bc6f0bee71e46c30fc36299eb5201a0e515e943cfe7c28072b3b",
+      "source_url": "https://github.com/OWASP-Benchmark/BenchmarkPython",
+      "dataset": "OWASP BenchmarkPython",
+      "license_or_terms": "GPL-3.0",
+      "tool": "Bandit",
+      "created_at": "2026-12-14T06:40:48.910846+00:00",
+      "version": "0.1"
+    },
+    "raw/bandit_restaurant.json": {
+      "sha256": "732084e629f6333b140a597b92625716c1b55804a672ad617cb4c256a7f12db8",
+      "source_url": "https://github.com/theowni/Damn-Vulnerable-RESTaurant-API-Game",
+      "dataset": "Damn Vulnerable RESTaurant API",
+      "license_or_terms": "GPL-3.0",
+      "tool": "Bandit",
+      "created_at": "2026-12-14T06:40:48.910846+00:00"
+    },
+    "raw/cwec/cwec_v5.0.xml": {
+      "sha256": "47165a9593def89c69b9ef50c34d99ac68db55df8373613e85e9cc9ceecefb1d",
+      "source_url": "https://cwe.mitre.org/data/xml/cwec_latest.xml.zip",
+      "dataset": "MITRE CWE 5.0",
+      "license_or_terms": "https://www.mitre.org/legal/terms-use",
+      "tool": null,
+      "created_at": "2026-12-14T06:40:48.910846+00:00"
+    },
+    "raw/damn_restaurant.zip": {
+      "sha256": "3fc06a6939ed054fe2182ca2856695ea5a06aaca169e914b220e87d1ed309bea",
+      "source_url": "https://github.com/theowni/Damn-Vulnerable-RESTaurant-API-Game",
+      "dataset": "Damn Vulnerable RESTaurant API",
+      "license_or_terms": "GPL-3.0",
+      "tool": null,
+      "created_at": "2026-12-14T06:40:48.910846+00:00"
+    },
+    "raw/nvd_cves.json": {
+      "sha256": "bb5a08b723a8061e70fd6d16b343cfa1b516c6059b74e25214864786d283e4f8",
+      "source_url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+      "dataset": "NIST NVD CVE 2.0",
+      "license_or_terms": "https://nvd.nist.gov/general/terms-of-use",
+      "tool": null,
+      "created_at": "2026-12-14T06:40:48.910846+00:00"
+    },
+    "raw/owasp_benchmarkpython.zip": {
+      "sha256": "badffe70c285ece4a7ca72530a6744dc08581a440906289436a1b7d13fd28640",
+      "source_url": "https://github.com/OWASP-Benchmark/BenchmarkPython",
+      "dataset": "OWASP BenchmarkPython",
+      "license_or_terms": "GPL-3.0",
+      "tool": null,
+      "created_at": "2026-12-14T06:40:48.910846+00:00",
+      "version": "0.1"
+    },
+    "raw/ruff_benchmark.sarif.json": {
+      "sha256": "bfb7558916cbc4c7eb36fa9bc7fad5bb2d9fa46a089d04469892eef3889e20b6",
+      "source_url": "https://github.com/OWASP-Benchmark/BenchmarkPython",
+      "dataset": "OWASP BenchmarkPython",
+      "license_or_terms": "GPL-3.0",
+      "tool": "Ruff",
+      "created_at": "2026-12-14T06:40:48.910846+00:00",
+      "version": "0.1"
+    },
+    "raw/ruff_restaurant.sarif.json": {
+      "sha256": "73ddba7cbf430391b96af10484157f91e7311734ab8325e15f6a93d49c487839",
+      "source_url": "https://github.com/theowni/Damn-Vulnerable-RESTaurant-API-Game",
+      "dataset": "Damn Vulnerable RESTaurant API",
+      "license_or_terms": "GPL-3.0",
+      "tool": "Ruff",
+      "created_at": "2026-12-14T06:40:48.910846+00:00"
+    },
+    "sources/owasp_benchmarkpython/BenchmarkPython-main/expectedresults-0.1.csv": {
+      "sha256": "6396f37c97cfd0c018db3d8750095ce6c678a083f83620cfb3e88fe27a46bb0c",
+      "source_url": "https://github.com/OWASP-Benchmark/BenchmarkPython",
+      "dataset": "OWASP BenchmarkPython",
+      "license_or_terms": "GPL-3.0",
+      "tool": null,
+      "created_at": "2026-12-14T06:40:48.910846+00:00",
+      "version": "0.1"
+    }
+  },
+  "tool_versions": {
+    "Bandit": "1.9.4",
+    "Ruff": "0.17.6"
+  },
+  "ground_truth_provenance": {
+    "MITRE_CWE_CAPEC": "Complete CWE-to-CAPEC relationships from MITRE CWE/CAPEC catalogs; catalog relation consistency, not expert-labeled findings.",
+    "NIST_NVD_CVE": "NVD CVE CWE values joined to complete MITRE CWE-to-CAPEC catalog relationships; derived labels, not expert-labeled CAPEC.",
+    "OWASP_BENCHMARK_PYTHON": "OWASP BenchmarkPython expectedresults-0.1.csv vulnerability/CWE labels joined to scanner findings by BenchmarkTest ID; CAPEC set derived from MITRE catalog relationships."
+  }
+}
